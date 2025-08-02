@@ -4,7 +4,7 @@ This project implements a **4-bit Johnson counter** using D flip-flops in Verilo
 
 ---
 
-## 🔧 Modules Used
+## Modules Used
 
 - `johnson_counter.v`: Contains the main logic for the 4-bit Johnson counter.
 - `d_flipflop.v`: Behavioral D flip-flop with synchronous reset.
@@ -12,7 +12,7 @@ This project implements a **4-bit Johnson counter** using D flip-flops in Verilo
 
 ---
 
-## 📈 Waveform Output
+##  Waveform Output
 
 The counter produces the following 8 unique states cyclically:
 
@@ -43,7 +43,7 @@ File Structure
 ├── johnson_counter.v(include johnsons and d flip flop)
 ├── testbench.v
 └── README.md
-
+...
 Author
 Nikshitha Shree C V
 B.E. VLSI Design & Technology 
